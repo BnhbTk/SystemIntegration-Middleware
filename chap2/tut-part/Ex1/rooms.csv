@@ -1,0 +1,41 @@
+faculty,room_name,capacity
+Faculty of Science,Amphi Pasteur,300
+Faculty of Science,Room S101,40
+Faculty of Science,Room S102,45
+Faculty of Science,Lab Chemistry 1,25
+Faculty of Science,Lab Physics 2,30
+Faculty of Engineering,Amphi Ibn Khaldoun,350
+Faculty of Engineering,Room E201,50
+Faculty of Engineering,Room E202,50
+Faculty of Engineering,Lab Electronics,28
+Faculty of Engineering,Lab Robotics,20
+Faculty of Medicine,Amphi Avicenne,400
+Faculty of Medicine,Room M110,60
+Faculty of Medicine,Room M111,60
+Faculty of Medicine,Anatomy Lab,35
+Faculty of Medicine,Simulation Room,18
+Faculty of Law,Amphi Montesquieu,320
+Faculty of Law,Room L05,70
+Faculty of Law,Room L06,65
+Faculty of Law,Moot Court,80
+Faculty of Law,Seminar Room L12,30
+Faculty of Economics,Amphi Keynes,280
+Faculty of Economics,Room EC03,55
+Faculty of Economics,Room EC04,55
+Faculty of Economics,Computer Lab EC1,32
+Faculty of Economics,Seminar Room EC9,25
+Faculty of Arts and Humanities,Amphi Averroes,250
+Faculty of Arts and Humanities,Room H14,45
+Faculty of Arts and Humanities,Room H15,45
+Faculty of Arts and Humanities,Language Lab,24
+Faculty of Arts and Humanities,Room H21,38
+Faculty of Computer Science,Amphi Turing,260
+Faculty of Computer Science,Room CS01,48
+Faculty of Computer Science,Room CS02,48
+Faculty of Computer Science,Lab Networks,30
+Faculty of Computer Science,Lab AI,26
+Faculty of Architecture,Amphi Le Corbusier,200
+Faculty of Architecture,Studio A1,35
+Faculty of Architecture,Studio A2,35
+Faculty of Architecture,Model Workshop,20
+Faculty of Architecture,Room AR07,42
